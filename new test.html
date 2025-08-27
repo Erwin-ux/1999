@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>拉普拉斯科算中心人员档案</title>
+    <style>
+      body {
+        margin: 0;
+        height: 100vh;
+        background-color: #eeeeee;
+      }
+      .shadow {
+        box-shadow: rgb(0 0 0 / 20%) 0px 2px 1px -1px,
+          rgb(0 0 0 / 14%) 0px 1px 1px 0px, rgb(0 0 0 / 12%) 0px 1px 3px 0px;
+      }
+      .flex {
+        display: flex;
+      }
+      .bai {
+        background-color: white;
+      }
+      .flex1 {
+        flex: 1;
+      }
+      .column {
+        flex-direction: column;
+      }
+      .mg8 {
+        margin: 8px;
+      }
+      .mgr8 {
+        margin-right: 8px;
+      }
+      .mgt8 {
+        margin-top: 8px;
+      }
+    </style>
+  </head>
+  <body class="flex">
+    <!--侧边栏-->
+    <div style="width: 200px; z-index: 1" class="bai shadow">
+      <!--头像-->
+      <div
+        style="
+          padding: 10px;
+          align-items: center;
+          justify-content: center;
+          border-bottom: 1px solid #999;
+        "
+      >
+        <img
+          src="https://i.imgs.ovh/2025/08/25/mlgzg.png"
+          alt="mlgzg.png"
+          height="100px"
+          width="200px"
+        />
+      </div>
+      <!--导航-->
+      <div></div>
+    </div>
+    <!--主区域-->
+    <div class="flex1 flex column">
+      <!--头部栏-->
+      <div style="height: 100px; z-index: 1" class="bai shadow"></div>
+      <!--内容区-->
+      <div style="overflow: auto" class="flex flex1">
+        <!--左区-->
+        <div style="flex: 3" class="flex column mg8">
+          <!--数据区-->
+          <div class="flex">
+            <!--数据块-->
+            <div style="height: 160px" class="flex1 bai shadow mgr8">
+              <img
+                src="https://i.imgs.ovh/2025/08/25/mlehn.png"
+                alt="mlehn.png"
+                height="100%"
+                width="100%"
+              />
+            </div>
+            <!--数据块-->
+            <div style="height: 160px" class="flex1 bai shadow mgr8">
+              <img
+                src="https://i.imgs.ovh/2025/08/25/mlMdM.png"
+                alt="mlMdM.png"
+                height="100%"
+                width="100%"
+              />
+            </div>
+            <!--数据块-->
+            <div style="height: 160px" class="flex1 bai shadow mgr8">
+              <img
+                src="https://i.imgs.ovh/2025/08/25/mlnHe.png"
+                alt="mlnHe.png"
+                height="100%"
+                width="100%"
+              />
+            </div>
+            <!--数据块-->
+            <div style="height: 160px" class="flex1 bai shadow">
+              <img
+                src="https://i.imgs.ovh/2025/08/25/mloGC.png"
+                alt="mloGC.png"
+                height="100%"
+                width="100%"
+              />
+            </div>
+          </div>
+          <!--列表区-->
+          <div class="flex column">
+            <!--列表项-->
+            <div style="height: 260px" class="bai shadow mgt8 column">
+              <div style="font-size: 24px; padding: 12px">
+                <b>当期活动（复刻）</b>
+              </div>
+              <div class="flex">
+                <div style="padding: 12px">
+                  <img
+                    src="https://i.imgs.ovh/2025/08/25/mhcxe.png"
+                    alt="mhcxe.png"
+                    height="160px"
+                    width="300px"
+                  />
+                </div>
+                <div class="column">
+                  <div style="padding: 20px 10px 0px 10px">
+                    <b>当期干员查看</b>
+                  </div>
+                  <div class="flex">
+                    <div
+                      style="align-items: center; justify-content: center"
+                      class="column"
+                    >
+                      <div style="padding: 20px 12px 6px 12px">
+                        <img
+                          src="https://i.imgs.ovh/2025/08/25/mGLM0.png"
+                          alt="mGLM0.png"
+                          height="80px"
+                          width="80px"
+                        />
+                      </div>
+                      <div style="text-align: center">佩佩</div>
+                    </div>
+                    <div
+                      style="align-items: center; justify-content: center"
+                      class="column"
+                    >
+                      <div style="padding: 20px 12px 6px 12px">
+                        <img
+                          src="https://i.imgs.ovh/2025/08/25/mGKCc.png"
+                          alt="mGKCc.png"
+                          height="80px"
+                          width="80px"
+                        />
+                      </div>
+                      <div style="text-align: center">娜仁图亚</div>
+                    </div>
+                    <div
+                      style="align-items: center; justify-content: center"
+                      class="column"
+                    >
+                      <div style="padding: 20px 12px 6px 12px">
+                        <img
+                          src="https://i.imgs.ovh/2025/08/25/mmL1N.png"
+                          alt="mmL1N.png"
+                          height="80px"
+                          width="80px"
+                        />
+                      </div>
+                      <div style="text-align: center">莎草</div>
+                    </div>
+                    <div
+                      style="align-items: center; justify-content: center"
+                      class="column"
+                    >
+                      <div style="padding: 20px 12px 6px 12px">
+                        <img
+                          src="https://i.imgs.ovh/2025/08/25/mmUTH.png"
+                          alt="mmUTH.png"
+                          height="80px"
+                          width="80px"
+                        />
+                      </div>
+                      <div style="text-align: center">衡沙</div>
+                    </div>
+                    <!--分一下我怕我忘了-->
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!--列表项-->
+            <div style="height: 260px" class="bai shadow mgt8 column">
+              <div style="font-size: 24px; padding: 12px">
+                <b>当期卡池（常驻轮换）</b>
+              </div>
+              <div class="flex">
+                <div style="padding: 12px">
+                  <img
+                    src="https://i.imgs.ovh/2025/08/25/mXuaX.png"
+                    alt="mXuaX.png"
+                    height="160px"
+                    width="300px"
+                  />
+                </div>
+                <div class="column">
+                  <div style="padding: 20px 10px 0px 10px">
+                    <b>当期干员查看</b>
+                  </div>
+                  <div class="flex">
+                    <div
+                      style="align-items: center; justify-content: center"
+                      class="column"
+                    >
+                      <div style="padding: 20px 12px 6px 12px">
+                        <img
+                          src="https://i.imgs.ovh/2025/08/25/mGKCc.png"
+                          alt="mGKCc.png"
+                          height="80px"
+                          width="80px"
+                        />
+                      </div>
+                      <div style="text-align: center">娜仁图亚</div>
+                    </div>
+                    <div
+                      style="align-items: center; justify-content: center"
+                      class="column"
+                    >
+                      <div style="padding: 20px 12px 6px 12px">
+                        <img
+                          src="https://i.imgs.ovh/2025/08/25/mwLMM.png"
+                          alt="mwLMM.png"
+                          height="80px"
+                          width="80px"
+                        />
+                      </div>
+                      <div style="text-align: center">斥罪</div>
+                    </div>
+                    <div
+                      style="align-items: center; justify-content: center"
+                      class="column"
+                    >
+                      <div style="padding: 20px 12px 6px 12px">
+                        <img
+                          src="https://i.imgs.ovh/2025/08/25/mw9cU.png"
+                          alt="mw9cU.png"
+                          height="80px"
+                          width="80px"
+                        />
+                      </div>
+                      <div style="text-align: center">风丸</div>
+                    </div>
+                    <div
+                      style="align-items: center; justify-content: center"
+                      class="column"
+                    >
+                      <div style="padding: 20px 12px 6px 12px">
+                        <img
+                          src="https://i.imgs.ovh/2025/08/25/mwMlQ.png"
+                          alt="mwMlQ.png"
+                          height="80px"
+                          width="80px"
+                        />
+                      </div>
+                      <div style="text-align: center">青枳</div>
+                    </div>
+                    <div
+                      style="align-items: center; justify-content: center"
+                      class="column"
+                    >
+                      <div style="padding: 20px 12px 6px 12px">
+                        <img
+                          src="https://i.imgs.ovh/2025/08/25/mwNya.png"
+                          alt="mwNya.png"
+                          height="80px"
+                          width="80px"
+                        />
+                      </div>
+                      <div style="text-align: center">深律</div>
+                    </div>
+                    <!--分一下我怕我忘了-->
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!--列表项-->
+            <div style="height: 260px" class="bai shadow mgt8 column">
+              <div style="font-size: 24px; padding: 12px">
+                <b>当期卡池（联合行动）</b>
+              </div>
+              <div class="flex">
+                <div style="padding: 12px">
+                  <img
+                    src="https://i.imgs.ovh/2025/08/25/mXcxN.png"
+                    alt="mXcxN.png"
+                    height="160px"
+                    width="300px"
+                  />
+                </div>
+                <div class="column">
+                  <div style="padding: 20px 10px 0px 10px">
+                    <b>当期干员查看</b>
+                  </div>
+                  <div class="flex">
+                    <div
+                      style="align-items: center; justify-content: center"
+                      class="column"
+                    >
+                      <div style="padding: 20px 12px 6px 12px">
+                        <img
+                          src="https://i.imgs.ovh/2025/08/25/mXMbn.png"
+                          alt="mXMbn.png"
+                          height="80px"
+                          width="80px"
+                        />
+                      </div>
+                      <div style="text-align: center">妮芙</div>
+                    </div>
+                    <div
+                      style="align-items: center; justify-content: center"
+                      class="column"
+                    >
+                      <div style="padding: 20px 12px 6px 12px">
+                        <img
+                          src="https://i.imgs.ovh/2025/08/25/mXt24.png"
+                          alt="mXt24.png"
+                          height="80px"
+                          width="80px"
+                        />
+                      </div>
+                      <div style="text-align: center">伊内丝</div>
+                    </div>
+                    <div
+                      style="align-items: center; justify-content: center"
+                      class="column"
+                    >
+                      <div style="padding: 20px 12px 6px 12px">
+                        <img
+                          src="https://i.imgs.ovh/2025/08/25/mXIFN.png"
+                          alt="mXIFN.png"
+                          alt="mmL1N.png"
+                          height="80px"
+                          width="80px"
+                        />
+                      </div>
+                      <div style="text-align: center">隐德来希</div>
+                    </div>
+                    <div
+                      style="align-items: center; justify-content: center"
+                      class="column"
+                    >
+                      <div style="padding: 20px 12px 6px 12px">
+                        <img
+                          src="https://i.imgs.ovh/2025/08/25/mXq9d.png"
+                          alt="mXq9d.png"
+                          height="80px"
+                          width="80px"
+                        />
+                      </div>
+                      <div style="text-align: center">烛煌</div>
+                    </div>
+                    <!--分一下我怕我忘了-->
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!--列表项-->
+            <div style="height: 160px" class="bai shadow mgt8"></div>
+            <!--列表项-->
+            <div style="height: 160px" class="bai shadow mgt8"></div>
+            <!--列表项-->
+            <div style="height: 160px" class="bai shadow mgt8"></div>
+            <!--列表项-->
+            <div style="height: 160px" class="bai shadow mgt8"></div>
+          </div>
+        </div>
+        <!--右区-->
+        <div style="flex: 1" class="flex column mgr8 mgt8">
+          <!--消息区-->
+          <div style="height: 100px" class="bai shadow">
+            <p
+              style="
+                font-size: 24px;
+                text-align: center;
+                justify-content: center;
+              "
+            >
+              <b>新干员追加</b>
+            </p>
+          </div>
+          <!--提示区-->
+          <div
+            style="
+              height: 200px
+              justify-content: center;
+              align-items: center;
+            "
+            class="bai shadow mgt8 flex"
+          >
+            <div>
+              <img
+                src="https://i.imgs.ovh/2025/08/25/mI5Rx.png"
+                alt="mI5Rx.png"
+                style="
+                  padding: 10px;
+                  align-items: center;
+                  justify-content: center;
+                "
+                height="100px"
+                width="100px"
+              />
+            </div>
+            <div>
+              <div>限定六星</div>
+              <div style="font-size: 24px"><b>斩业星熊</b></div>
+            </div>
+          </div>
+          <!--提示区-->
+          <div
+            style="
+              height: 200px
+              justify-content: center;
+              align-items: center;
+            "
+            class="bai shadow mgt8 flex"
+          >
+            <div>
+              <img
+                src="https://i.imgs.ovh/2025/08/25/mIR81.png"
+                alt="mIR81.png"
+                style="
+                  padding: 10px;
+                  align-items: center;
+                  justify-content: center;
+                "
+                height="100px"
+                width="100px"
+              />
+            </div>
+            <div>
+              <div>陪跑六星</div>
+              <div style="font-size: 24px"><b>遥</b></div>
+            </div>
+          </div>
+          <!--提示区-->
+          <div
+            style="
+              height: 200px
+              justify-content: center;
+              align-items: center;
+            "
+            class="bai shadow mgt8 flex"
+          >
+            <div>
+              <img
+                src="https://i.imgs.ovh/2025/08/25/mIsTh.png"
+                alt="mIsTh.png"
+                style="
+                  padding: 10px;
+                  align-items: center;
+                  justify-content: center;
+                "
+                height="100px"
+                width="100px"
+              />
+            </div>
+            <div>
+              <div>新增五星</div>
+              <div style="font-size: 24px"><b>吉星</b></div>
+            </div>
+          </div>
+          <!--提示区-->
+          <div
+            style="
+              height: 200px
+              justify-content: center;
+              align-items: center;
+            "
+            class="bai shadow mgt8 flex"
+          >
+            <div>
+              <img
+                src="https://i.imgs.ovh/2025/08/25/mKjWQ.png"
+                alt="mKjWQ.png"
+                style="
+                  padding: 10px;
+                  align-items: center;
+                  justify-content: center;
+                "
+                height="100px"
+                width="100px"
+              />
+            </div>
+            <div class="column">
+              <div>赠送五星</div>
+              <div style="font-size: 24px"><b>松桐</b></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
